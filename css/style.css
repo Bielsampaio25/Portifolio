@@ -78,6 +78,30 @@ main{
     gap: 10px;
 }
 
+.redes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.redes a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: .3s;
+}
+
+.redes img{
+    object-fit: contain;
+}
+
+.redes a:hover{
+    transform: translateY(-4px);
+}
+
 @media (max-width: 900px) {
 
     .nav-container{
@@ -214,6 +238,47 @@ main{
     .links a,
     .contato p{
         font-size: 14px;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .redes{
+        gap: 18px;
+        padding: 15px;
+    }
+
+    .redes img{
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+@media (max-width: 480px){
+
+    .redes{
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .redes img{
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+@media (max-width: 360px){
+
+    .redes{
+        gap: 12px;
+    }
+
+    .redes img{
+        width: 28px;
+        height: 28px;
     }
 
 }
